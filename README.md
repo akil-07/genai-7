@@ -101,7 +101,8 @@ if __name__ == "__main__":
 - **Local URL:** `http://127.0.0.1:7860/`
 - **Public Shareable Link:** `https://<generated-hash>.gradio.live`
 
----
 
+---
+<img width="876" height="541" alt="image" src="https://github.com/user-attachments/assets/813a6e52-ceaf-4f53-845b-fceaf745ef3f" />
 ## RESULT:
 The prototype application for text-to-image generation utilizing the Stable Diffusion model and the Gradio framework was successfully developed, tested, and deployed with an intuitive web interface for real-time user interaction.
